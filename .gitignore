@@ -1,0 +1,29 @@
+# Git ignore file - prevents committing sensitive data
+
+# Environment variables (contains API keys)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (session storage)
+data/*.json
+
+# Logs
+*.log
